@@ -1,0 +1,13 @@
+torch
+torchaudio
+transformers
+datasets
+jiwer
+librosa
+soundfile
+accelerate
+evaluate
+huggingface_hub
+pandas
+matplotlib
+seaborn

@@ -1,0 +1,17 @@
+# Model checkpoints 
+part_b/whisper-az-finetuned/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+~/.cache/huggingface/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+*.tar.gz
+*.mp3
+*.wav
